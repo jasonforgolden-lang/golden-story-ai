@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+ai_keys.json
+*_keys.json
+secrets/
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs & Cache
+*.log
+*.jsonl
+logs/
+.cache/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Model & Data
+*.bin
+*.gguf
+*.safetensors
+models/
+data/raw/
+
+# Test coverage
+.coverage
+htmlcov/
+coverage.xml
+
+# Distribution
+*.vsix
+*.whl
+*.tar.gz

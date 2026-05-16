@@ -1,0 +1,25 @@
+# Golden Story AI — Python Dependencies
+
+# ── Core ──────────────────────────────────────────────────────
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# ── AI Provider SDKs (선택적 / Optional) ──────────────────────
+google-generativeai>=0.8.0       # Gemini
+anthropic>=0.34.0                 # Claude
+openai>=1.40.0                    # OpenAI / OpenRouter / Groq
+
+# ── Web Scraping (Researcher skills) ──────────────────────────
+beautifulsoup4>=4.12.0
+html5lib>=1.1
+
+# ── Data & Analysis ────────────────────────────────────────────
+python-dateutil>=2.8.0
+
+# ── CLI & Output ───────────────────────────────────────────────
+colorama>=0.4.6                   # Windows color support
+rich>=13.0.0                      # Pretty terminal output
+
+# ── Dev & Testing ──────────────────────────────────────────────
+pytest>=8.0.0
+pytest-asyncio>=0.23.0

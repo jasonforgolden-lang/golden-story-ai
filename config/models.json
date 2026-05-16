@@ -1,0 +1,46 @@
+{
+  "model_catalog": {
+    "gemini": {
+      "recommended": "gemini-2.5-flash-preview-05-20",
+      "flagship": "gemini-2.5-pro-preview-05-06",
+      "economy": "gemini-2.0-flash-lite",
+      "context_window": 1000000
+    },
+    "claude": {
+      "recommended": "claude-sonnet-4-5",
+      "flagship": "claude-opus-4-5",
+      "economy": "claude-haiku-3-5",
+      "context_window": 200000
+    },
+    "openai": {
+      "recommended": "gpt-4o-mini",
+      "flagship": "gpt-4o",
+      "context_window": 128000
+    },
+    "groq": {
+      "recommended": "llama-3.3-70b-versatile",
+      "flagship": "llama-3.3-70b-versatile",
+      "context_window": 128000
+    },
+    "openrouter": {
+      "recommended": "deepseek/deepseek-chat",
+      "flagship": "deepseek/deepseek-r1",
+      "context_window": 128000
+    }
+  },
+  "skill_routing": {
+    "brand_narrative": "gemini",
+    "script_writing": "gemini",
+    "copywriting": "claude",
+    "check_system": "groq",
+    "update_system": "gemini",
+    "seo_blog": "claude",
+    "default": "gemini"
+  },
+  "generation": {
+    "temperature": 0.75,
+    "max_tokens": 4096,
+    "timeout_seconds": 60
+  },
+  "last_updated": "2026-05-16"
+}
